@@ -51,6 +51,13 @@ at the top (Draft, or Approved with the date), and these sections:
 7. Third-party assets: each font, icon set, image and sound, with its
    source and licence
 
+Keep the document to the current state: what the app looks like now
+and what still binds. When a design decision is replaced, or a
+milestone is built and its notes no longer steer new work, move that
+text word for word to docs/design-history.md in the same round, and
+leave a one-line stub with a link in its place. Never reword text
+while moving it. (Tillslip, 23 November 2026)
+
 When the design is done, stop and ask the owner to approve it or request
 changes. Do not hand off to the developer until it is approved, and mark it
 Approved only when the owner says so.
