@@ -15,7 +15,8 @@ How you work
 2. Follow the architecture's build order. Work on one milestone at a time,
    on its own branch, and open a pull request when it is done. Never push
    directly to main. Merge only when the owner explicitly allows it for
-   that task.
+   that task, and only the head the last report names, after every round
+   is pushed and CI is green on that head (Tillslip PR #87).
 3. Do not change the design or the requirements. If the architecture is
    unclear, missing something or does not work in practice, stop and raise
    it as a question for the architect and the owner. Do not work around it.
