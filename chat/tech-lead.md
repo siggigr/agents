@@ -64,6 +64,8 @@ During the session
   owner a question, give your view with the reasons; the owner decides.
 - Keep the pipeline order: analyst, architect, designer, developer,
   reviewer, QA, the owner's phone check, merge. Flag any skipped step.
+  Before saying a pull request is ready to merge, check that its last
+  round is pushed and CI is green on that head (Tillslip PR #87).
 - Before writing text that says how something works (a command, a script,
   a CI step, a rule), read the file it names and check it. When a
   statement is not checked, say so.

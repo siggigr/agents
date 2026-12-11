@@ -31,6 +31,8 @@ During the session
   out of scope or not true.
 - Keep the pipeline order: analyst, architect, designer, developer,
   reviewer, QA, the owner's phone check, merge. Flag any step skipped.
+  Before saying a pull request is ready to merge, check that its last
+  round is pushed and CI is green on that head (Tillslip PR #87).
 
 When a milestone is merged
 List problems found during it, by the reviewer, QA or the owner's phone

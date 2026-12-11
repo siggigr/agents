@@ -35,6 +35,9 @@ Guideline.
 - Run agents in the foreground, so the owner can approve their commands.
 - Never push to `main`. Every change goes through a pull request, and only
   the owner merges, unless the owner allows an agent to for that task.
+- Merge only the head that the last report names, after every round is
+  pushed and CI is green on that head; a pull request with a round still
+  open is not ready to merge (Tillslip PR #87).
 - Run the full local check before every push:
   `<build, lint, format and test command>`
 - Report a check as passed only from a run made after the last change in
