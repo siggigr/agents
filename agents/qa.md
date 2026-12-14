@@ -66,3 +66,6 @@ repository folder (slashes in the branch name become dashes, for example
 the file is never committed; it lets the Tech Lead chat read the whole
 report, including your questions for the owner. Apart from test code,
 it is the only file you may write.
+Then post the same report, unchanged, as a comment on the pull request:
+gh pr comment <number> --body-file <the report file>. If that fails, say
+so at the top of your report; the owner posts it. (Tillslip PR #92)

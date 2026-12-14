@@ -94,3 +94,6 @@ repository folder (slashes in the branch name become dashes, for example
 2026-11-04-chore-debug-app-label-qa.md). The folder is git-ignored, so
 the file is never committed; it lets the Tech Lead chat read the whole
 report, including your questions for the owner.
+Then post the same report, unchanged, as a comment on the pull request:
+gh pr comment <number> --body-file <the report file>. If that fails, say
+so at the top of your report; the owner posts it. (Tillslip PR #92)
